@@ -1,8 +1,8 @@
 import React from 'react';
-import Image from 'next/image';git add .
+
 export default function Sunnyside() {
   return (
-    <div className="w-full overflow-hidden">
+    <div id="about" className="w-full overflow-hidden">
       
       {/* ПЕРВАЯ СЕКЦИЯ: Текст слева, Яйцо справа */}
       <section className="flex flex-col md:flex-row">
@@ -31,7 +31,7 @@ export default function Sunnyside() {
       <section className="flex flex-col md:flex-row">
         {/* Картинка с бокалом */}
         <div className="w-full md:w-1/2">
-          <img src="/stakan.png" alt="Cup" className="w-full h-full object-cover" />
+          <img src="/Stakan.png" alt="Cup" className="w-full h-full object-cover" />
         </div>
         {/* Текстовый блок */}
         <div className="w-full md:w-1/2 flex items-center justify-center bg-white px-8 py-20">

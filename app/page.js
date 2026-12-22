@@ -9,15 +9,16 @@ import Gallery from './components/Image';
 function page() {
   return (
     <div>
-      
       <Ananas />
-       <BrandSection />
-      <ServicesSection />
+      <BrandSection />
+      <div id="services">
+        <ServicesSection />
+      </div>
       <Partner />
-      <Gallery />
-    
-
-     <Footer />
+      <div id="projects">
+        <Gallery />
+      </div>
+      <Footer />
     </div>
   )
 }
